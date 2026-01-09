@@ -68,3 +68,4 @@ export const postData = [
     },
   ];
   
+  export default postData
